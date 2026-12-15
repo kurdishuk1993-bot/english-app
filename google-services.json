@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "938338673027",
+    "project_id": "modified-throne-8g33w",
+    "storage_bucket": "modified-throne-8g33w.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:938338673027:android:9f63afc9feeac1a11896b6",
+        "android_client_info": {
+          "package_name": "com.aistudio.britishenglish.zkmqwx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "938338673027-mcv9c14ju2tqmqb7v66ipr1p3p02qipq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBasLp6TRd4hhIRSY9aEGB4e5Rnx93UlSQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "938338673027-mcv9c14ju2tqmqb7v66ipr1p3p02qipq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
